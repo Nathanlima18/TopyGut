@@ -2243,3 +2243,22 @@ button {
         transition: none;
     }
 }
+
+/* cards e detalhes */
+.card-produto,.card-pao-queijo{display:flex;flex-direction:column}
+.produto-imagem{height:auto;aspect-ratio:1/1}
+.produto-conteudo{display:flex;flex-direction:column;flex:1;text-align:center;align-items:center;padding:24px}
+.produto-conteudo p{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;min-height:0;margin-bottom:20px}
+.produto-conteudo .produto-botao{margin-top:auto;width:100%;border-radius:12px;cursor:pointer}
+.modal-produto-publico-imagem{aspect-ratio:1/1;max-height:45vh;background:#fff}
+.modal-produto-publico-imagem img{object-fit:contain}
+.modal-produto-publico-descricao{white-space:pre-line}
+.modal-produto-publico-descricao:empty{display:none}
+.modal-produto-publico-fechar{background:#fff;border-radius:50%;width:40px;height:40px;line-height:1;z-index:2}
+
+.parcerias-logos{display:flex;flex-wrap:wrap;justify-content:center;gap:30px;margin-top:30px}
+.parcerias-logos div{background:#fff;border-radius:20px;width:280px;height:150px;padding:20px;display:flex;align-items:center;justify-content:center}
+.parcerias-logos img{width:100%;height:100%;object-fit:contain}
+.parcerias-logos{gap:60px;align-items:center}
+.parcerias-logos div{background:none;padding:0;width:300px;height:150px}
+#parcerias p{font-size:clamp(24px,4vw,36px);font-weight:800}
